@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsBanner1" value="name:id;datatype:int,name:titulo;datatype:string,name:banner;datatype:string" />
+	<infoitem key="UD_rsBanner2" value="name:id;datatype:int,name:titulo;datatype:string,name:banner;datatype:string" />
+	<infoitem key="UD_rsconfig" value="name:banner;datatype:int,name:banner_interna;datatype:int,name:id;datatype:int" />
+</info>

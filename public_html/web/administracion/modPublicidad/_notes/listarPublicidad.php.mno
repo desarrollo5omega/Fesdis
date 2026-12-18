@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rspublicidad1" value="name:titulo;datatype:string,name:imagen;datatype:string,name:enlace;datatype:string,name:id_publicidad;datatype:int,name:seccion;datatype:string" />
+</info>

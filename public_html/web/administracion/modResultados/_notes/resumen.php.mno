@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsZonas" value="name:id;datatype:int,name:zona;datatype:string,name:elegidos;datatype:int" />
+	<infoitem key="UD_rsListas" value="name:lista;datatype:int" />
+	<infoitem key="UD_rsVotos" value="name:id;datatype:int,name:candidato;datatype:int,name:usuario;datatype:int,name:fecha;datatype:datetime,name:opinion;datatype:blob,name:ip;datatype:string,name:isp;datatype:string,name:zona;datatype:int" />
+	<infoitem key="MM_css_include" value="" />
+</info>

@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsregistro_revisoria" value="name:empresa;datatype:int,name:nit;datatype:int,name:correo;datatype:int,name:principal;datatype:int,name:suplente;datatype:int,name:horas;datatype:int,name:valor;datatype:int,name:fecha;datatype:int,name:id;datatype:int" />
+</info>

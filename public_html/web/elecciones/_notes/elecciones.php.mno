@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="MM_css_include" value="../estilosSWBBVA.css,../fancybox/fancybox/jquery.fancybox-1.3.4.css" />
+	<infoitem key="UD_rscustom" value="name:kt_login_id;datatype:int" />
+</info>

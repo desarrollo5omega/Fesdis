@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rscontenidos" value="name:titulo;datatype:int,name:descripcion;datatype:int,name:imagen;datatype:int,name:seccion;datatype:int,name:enlace;datatype:int,name:activo;datatype:int,name:id_contenido;datatype:int" />
+</info>

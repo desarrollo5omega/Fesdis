@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rscorreos1" value="name:asunto;datatype:string,name:correo;datatype:string,name:idCorreo;datatype:int" />
+</info>

@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsConfig" value="name:banner1;datatype:string,name:banner2;datatype:string" />
+</info>

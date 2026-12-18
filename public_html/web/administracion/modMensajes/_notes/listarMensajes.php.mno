@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsmensajes1" value="name:nombre;datatype:string,name:cedula;datatype:string,name:telefono;datatype:string,name:movil;datatype:string,name:email;datatype:string,name:ciudad;datatype:string,name:asunto;datatype:string,name:comentario;datatype:blob,name:fecha;datatype:datetime,name:id;datatype:int" />
+</info>

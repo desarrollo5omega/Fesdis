@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="MM_css_include" value="" />
+	<infoitem key="UD_rsusuarios_elecciones" value="name:cedula;datatype:int,name:nombre;datatype:int,name:correo;datatype:int,name:id;datatype:int" />
+	<infoitem key="UD_rsUsuario" value="name:id;datatype:int,name:cedula;datatype:string,name:clave;datatype:string,name:nombre;datatype:string,name:correo;datatype:string,name:zona;datatype:int,name:activo;datatype:int,name:estado;datatype:int" />
+	<infoitem key="UD_rsVotacion" value="name:id;datatype:int,name:fecha_inicio;datatype:datetime,name:fecha_final;datatype:datetime,name:archivo;datatype:string,name:archivo2;datatype:string,name:archivo3;datatype:string" />
+</info>

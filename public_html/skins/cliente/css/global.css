@@ -1,0 +1,472 @@
+/* CSS Document */
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+@import url(../fuentes/fuentes.css);
+
+:root {
+    --grisHeader: #e6e6e6;
+    --negroHeader:  #343a40;
+    --grisFiltro: #f8f9fa;
+    --iconoFiltro: #212529;
+    --verdeFesdis: #77bc23;
+    --azulcorte: #0093c7;
+    --verdecorte: #77bc23;
+    --grisTitle: #6c757d;
+	--azuloscorte: #0133a0;
+	--blancorte: #fff;
+}
+
+*{
+    font-family: "Exo 2", sans-serif;
+}
+
+/* Login */
+.login-fondo {
+    background: url(/skins/oficina/images/FondoOfVirtual.jpg) #CCCCCC fixed center center no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+
+.login-header {
+	background: #FFF;
+	height: 100px;
+	color: #FFFFFF;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.login-header img{
+	width: auto;
+	height: 100%;
+}
+
+.login-caja {
+	position: relative;
+	width: 80%;
+	top: 100px;
+	left: inherit;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin-left: 0;
+	background: transparent;
+	margin: auto;
+	padding-top: 0;
+}
+
+.login-caja * {
+	font-family: "Exo 2", sans-serif;
+}
+
+.login-caja .login-content{
+	width: 35%;
+}
+
+.login-image{
+	width: 60%;
+	display: flex;
+	justify-content: center;
+}
+
+.login-image img{
+	width: 90%;
+}
+
+.login-caja .login-content {
+    padding: 20px;
+    min-height: 250px;
+    padding-right: 50px;
+    padding-left: 50px;
+    font-size: 12px;
+    color: #FFFFFF;
+    font-weight: 300;
+}
+
+.login-caja .login-content h2{
+	font-size: 2rem;
+	font-weight: 300;
+	color: #fff !important;
+	text-align: center;
+}
+
+.login-caja .login-content h2 span{
+	font-size: 2rem;
+	font-weight: 300;
+	color: #fff !important;
+	text-align: center;
+}
+
+.login-caja .login-content h2 span:nth-child(1){
+	font-size: 2rem;
+}
+
+.login-caja .login-content h2 span:nth-child(3){
+	font-size: 2.8rem;
+	font-weight: 600;
+}
+
+.login-caja .login-content h2 span:nth-child(5){
+	font-size: 2rem;
+	font-weight: 600;
+}
+
+.login-caja .login-content .login-input{
+	background-color: #fff;
+	border-radius: 8px !important;
+	color: #585858;
+	border: none;
+	padding: 8px 15px;
+	font-weight: 300;
+	font-size: 1rem;
+}
+
+.login-caja .login-content .login-input::placeholder{
+	color: #929292;
+	font-size: 0.87rem;
+}
+
+.login-caja .login-content .btn-azul-login{
+	width: 100%;
+	background-color: #05c6ef;
+	color: #183f58;
+	padding: 8px 15px;
+	font-size: 1rem;
+	font-weight: 500;
+	border-radius: 8px !important;
+	transition: 300ms ease;
+	border: 0px;
+}
+
+.login-caja .login-content .btn-azul-login:hover{
+	background-color: #183f58;
+	color: #05c6ef;
+	transition: 300ms ease;
+}
+
+.login-caja .login-content .olvido{
+	font-size: 1rem !important;
+	text-decoration: none;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 300;
+    display: inline-block;
+}
+
+.login-caja .login-content .error_login {
+	background: rgba(255, 0, 0, 0.3);
+	color: #FFFFFF;
+	padding: 5px;
+	text-align: center;
+	border-radius: 0.5em;
+	font-weight: 300;
+	font-size: 14px;
+}
+
+.login-caja .login-content .mensaje_login {
+	background: rgba(38, 168, 33, 0.6);
+	color: #FFFFFF;
+	padding: 5px;
+	text-align: center;
+	border-radius: 0.5em;
+	font-weight: 300;
+	font-size: 14px;
+}
+
+.login-caja .login-content-transparente .form-control {
+	border-radius: 8px !important;
+}
+
+.login-caja .login-content-transparente .form-control::placeholder{
+	color: #929292;
+	font-size: 0.87rem;
+}
+
+.login-derechos {
+	position: absolute;
+	bottom: 0px;
+	width: 100%;
+	left: 0px;
+	text-align: center;
+	padding-bottom: 10px;
+	padding-top: 10px;
+	color: rgb(255, 255, 255);
+	font-weight: 300;
+	font-size: 14px;
+	font-family: 'open_sans' !important;
+}
+
+.login-derechos a {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: 'open_sans' !important;
+}
+
+@media (max-width: 768px){
+	.login-caja{
+		width: 100%;
+		margin-bottom: 200px;
+	}
+	.login-image{
+		display: none;
+	}
+	.login-caja .login-content{
+		width: 100%;
+	}
+	.login-fondo {
+		min-width: inherit;
+		width: 100%;
+		height: 100%;
+	}
+	.heigthImpor {
+		height: 80px !important;
+	}
+	.bck-white {
+		background: transparent;
+	}
+}
+
+
+/* Fin Login */
+
+/*----input-fields------*/
+
+.form {
+	--black: #000000;
+	--ch-black: #269cd8;
+	--eer-black: #1b1b1b;
+	--night-rider: #186288;
+	--white: #ffffff;
+	--af-white: #f3f3f3;
+	--ch-white: #e1e1e1;
+	--tomato: #fa5656;
+	padding: 25px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.form .input-fields {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.form .input-fields input {
+	height: 2.5em;
+	width: 2em;
+	outline: none;
+	text-align: center;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	font-size: 1.5rem;
+	color: var(--ch-black);
+	border-radius: 5px;
+	border: 2.5px solid var(--ch-white);
+}
+
+.form .input-fields input:focus {
+	border: 1px solid var(--night-rider);
+	box-shadow: inset 10px 10px 10px rgba(0, 0, 0, .15);
+	transform: scale(1.05);
+	transition: 0.5s;
+}
+
+.form .title {
+	font-size: 18px;
+}
+
+.form .description {
+	font-size: 14px;
+}
+
+
+.info-olvido{
+    font-size: 16px;
+    font-weight: 300;
+}
+.info-olvido strong{
+    color: #29abe2;
+    font-weight: 300;
+}
+
+
+
+.has-error{
+    position: relative;
+}
+.has-error .form-control{
+    border-color: #ffc4c4;
+}
+.has-error label{
+    color: red;
+}
+
+.has-error .with-errors{
+    background: #ffc4c4;
+    color: #6b0a0a;
+    padding: 5px;
+    text-align: center;
+    border-radius: 0 0 0.5em 0.5em;
+    font-weight: 700;
+    font-size: 10px;
+    position: absolute;
+    padding: 0;
+    height: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: -4px;
+}
+
+/* Header */
+header .header-content-home2 {
+    background-color: var(--blancorte);
+}
+
+header .header-content-home2 .text-header {
+    font-size: 22px;
+    color: var(--azuloscorte);
+	font-weight: 500;
+}
+
+header .header-content-home2 .icono-header {
+	max-height: 98px;
+}
+
+.logo3 {
+    width: 222px;
+}
+
+/* Fin Header */
+
+.color-azul-oscuro {
+    color: var(--azuloscorte);
+}
+
+.step-bck {
+    background-color: #f9f9f9;
+}
+
+.font-weight-bold {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.opcionesRadios {
+    height: 50px;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-form {
+    border: 1px solid #dedede;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.titulo-section {
+	font-size: 24px !important;
+	color: var(--verdecorte);
+	font-weight: bolder;
+	margin-right: 10px; /* Ajusta el margen derecho según sea necesario */
+}
+
+.title-line {
+	flex-grow: 1; /* Hace que la línea horizontal ocupe el espacio restante disponible */
+	margin-top: 1rem; /* Ajusta el margen superior según sea necesario */
+	border-top: 5px solid var(--azulcorte); /* Estilo de la línea horizontal, puedes cambiar el color y el estilo según tus necesidades */
+}
+
+hr {
+	opacity: 5 !important;
+}
+
+.btn-firma{
+	background-color: var(--azulcorte);
+	color: #fff;
+	font-weight: bold;
+	font-size: 22px;
+	padding: 10px 60px;
+	border-radius: 5px;
+	margin: 0 10px;
+	width: 245px;
+}
+
+.btn-firma:hover {
+	background-color: var(--azulcorte);
+	color: #fff;
+	font-weight: bold;
+	font-size: 22px;
+	padding: 10px 60px;
+	border-radius: 5px;
+	margin: 0 10px;
+	width: 245px;
+}
+
+.is-invalid {
+	border-color: #dc3545; /* Color rojo para el borde */
+}
+
+.icon-container {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 50px;
+	width: 50px;
+	background-color: var(--verdecorte);
+	border-radius: 50%;
+	box-shadow: 5px 5px 5px 10px rgba(255, 255, 255, 0.1);
+	z-index: 1;
+}
+
+.icon-container i {
+	font-size: 30px;
+	color: white !important;
+}
+
+.card-succes p {
+	font-size: 15px;
+}
+
+.card-succes {
+	width: 100%;
+	max-width: 400px;
+	padding-top: 20px; /* Espacio para el ícono */
+	position: relative;
+}
+
+.card-succes .card-body {
+	min-height: auto !important;
+}
+
+.btn-succes {
+	background-color: var(--verdecorte);
+	border-color: var(--verdecorte);
+    width: 50%;
+    margin: auto;
+}
+
+.btn-succes2 {
+	background-color: var(--verdecorte);
+    color: white;
+	border-color: var(--verdecorte);
+    border-radius: 0%;
+    width: 50%;
+    margin: auto;
+}
+
+.hv-100 {
+    height: 400px;
+}
+
+.title-auxilio {
+    background-color: var(--negroHeader);
+    color: white;
+}

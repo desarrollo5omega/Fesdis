@@ -1,0 +1,64 @@
+<head>
+  <meta charset="UTF-8">
+</head>
+
+<div class="container">
+		<table width="100%" border="1">
+			<tr>
+				<th>N de afiliación</th>
+				<th>Fecha de la firma</th>
+				<th>IP</th>
+				<th>Firma</th>
+				<th>estado</th>
+			</tr>
+											<tr>
+					<td>13</td>
+					<td>2020-11-09 21:30:57</td>
+					<td>200.118.62.93</td>
+					<td>Dilma Gonzalez de Alvarez</td>
+					<td>En estudio</td>
+				</tr>
+											<tr>
+					<td>12</td>
+					<td>2020-11-06 17:49:13</td>
+					<td>186.115.62.153</td>
+					<td>Katherine silva</td>
+					<td>Aprobado</td>
+				</tr>
+											<tr>
+					<td>11</td>
+					<td>2020-11-06 17:44:20</td>
+					<td>181.50.82.248</td>
+					<td>Diego jimenez</td>
+					<td>En estudio</td>
+				</tr>
+											<tr>
+					<td>9</td>
+					<td>2020-11-06 17:23:51</td>
+					<td>190.248.234.100</td>
+					<td>Laura Barreto</td>
+					<td>En estudio</td>
+				</tr>
+											<tr>
+					<td>7</td>
+					<td>2020-11-06 17:18:28</td>
+					<td>186.115.62.153</td>
+					<td>katherine silva</td>
+					<td>En estudio</td>
+				</tr>
+											<tr>
+					<td>4</td>
+					<td>2020-11-06 16:46:06</td>
+					<td>186.115.62.153</td>
+					<td>katherine silva</td>
+					<td>En estudio</td>
+				</tr>
+											<tr>
+					<td>3</td>
+					<td>2020-11-06 09:28:15</td>
+					<td>186.115.62.153</td>
+					<td>Katherine silva</td>
+					<td>En estudio</td>
+				</tr>
+					</table>
+</div>

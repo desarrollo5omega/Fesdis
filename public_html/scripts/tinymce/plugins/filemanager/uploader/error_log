@@ -1,0 +1,5 @@
+[12-May-2023 09:14:47 America/Bogota] PHP Deprecated:  Methods with the same name as their class will not be constructors in a future version of PHP; JUpload has a deprecated constructor in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/uploader/jupload.php on line 55
+[12-May-2023 09:14:47 America/Bogota] PHP Notice:  A non well formed numeric value encountered in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/uploader/jupload.php on line 247
+[12-May-2023 09:14:47 America/Bogota] PHP Notice:  A non well formed numeric value encountered in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/uploader/jupload.php on line 247
+[12-May-2023 09:14:47 America/Bogota] PHP Notice:  A non well formed numeric value encountered in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/uploader/jupload.php on line 247
+[12-May-2023 09:14:47 America/Bogota] PHP Notice:  A non well formed numeric value encountered in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/uploader/jupload.php on line 245

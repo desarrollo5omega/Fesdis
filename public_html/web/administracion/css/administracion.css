@@ -1,0 +1,178 @@
+@charset "utf-8";
+@import url(http://fonts.googleapis.com/css?family=Open+Sans);
+@import url(http://fonts.googleapis.com/css?family=Fjalla+One);
+body{
+margin:10px;
+background:url(../imagenes/fondo.jpg) repeat-x top center;
+}
+
+.cuadrologin{
+position:absolute;
+left:50%;
+top:50%;
+margin-top:-150px;
+margin-left:-300px;
+background:#FFFFFF;
+-webkit-border-radius: 0.5em;
+border-radius: 0.5em;
+width:600px;
+height:340px;
+padding:10px;
+-webkit-box-shadow:  0px 0px 5px 0px #cccccc;
+box-shadow:  0px 0px 5px 0px #cccccc;
+filter: 
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=0,strength=2),
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=45,strength=2),   
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=90,strength=2), 
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=135,strength=2), 
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=225,strength=2), 
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=270,strength=2),
+  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=320,strength=2);
+  z-index:1;
+}
+.cms1{
+position:absolute;
+left:50%;
+margin-left:150px;
+top:50%;
+margin-top:-180px;
+z-index:2;
+}
+.cms2{
+position:absolute;
+margin-left:-170px;
+margin-top:-100px;
+z-index:2;
+}
+.inferior{
+background:url(../imagenes/paisaje.png) repeat-x bottom;
+position:absolute;
+left:0;
+top:100%;
+width:100%;
+margin-top:-163px;
+height:163px;
+}
+.textofooterlogin{
+font-family: 'Open Sans', sans-serif;
+font-size:12px;
+color:#FFFFFF;
+width:1020px; 
+padding-top:75px;
+vertical-align:bottom;
+}
+.textoslogin{
+font-family: 'Fjalla One', sans-serif;
+color:#000066;
+font-size:18px;
+}
+.cuadrosu ,.cuadroc,.cuadroold{
+width:170px;
+background-color:#E2F0FB;
+font-family: 'Open Sans', sans-serif;
+color:#000099;
+border:0px;
+-webkit-border-radius: 0.5em;
+border-radius: 0.5em;
+padding-left:20px;
+outline:0px;
+}
+.cuadrosu{
+background:url(../imagenes/usuario.png) no-repeat left top  #E2F0FB;
+}
+.cuadroc{
+background: url(../imagenes/contrasena.png) no-repeat left top  #E2F0FB;
+}
+.botonEnviarlogin{
+background:url(../imagenes/ingresar.png);
+width:184px;
+height:71px;
+border:0px;
+cursor:pointer;
+}
+.textosOlvidologin{
+font-family: 'Open Sans', sans-serif;
+color:#C3CD2C;
+font-size:15px;
+font-weight:bold;
+text-decoration:none;
+}
+.error{
+font-family: 'Open Sans', sans-serif;
+color:#FF0000;
+font-size:10px;
+}
+
+.cuerpo{
+min-width:950px;
+width:950px;
+}
+.contenidosheader{
+font-family: 'Open Sans', sans-serif;
+color:#000099;
+font-size:13px;
+}
+.botones{
+background:#2460A8;
+width:170px;
+padding:10px;
+-webkit-border-radius: 0.5em;
+border-radius: 0.5em;
+margin-top:140px;
+padding-top:50px;
+}
+.botonSolo{
+	margin-bottom:10px;	
+}
+.botonSolo a{
+text-decoration:none;
+font-family: 'Open Sans', sans-serif;
+color:#FFFFFF;
+font-size:14px;
+border:0px;
+}
+.botonSolo a:hover{
+color:#C3CD2C;
+}
+.cuadropri{
+background:#FFFFFF;
+	padding:10px;
+	-webkit-box-shadow:  0px 0px 5px 0px #cccccc;
+	box-shadow:  0px 0px 5px 0px #cccccc;
+	filter: 
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=0,strength=2),
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=45,strength=2),   
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=90,strength=2), 
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=135,strength=2), 
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=225,strength=2), 
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=270,strength=2),
+	  progid:DXImageTransform.Microsoft.Shadow(color=#cccccc,direction=320,strength=2);
+	  -webkit-border-radius: 0.5em;
+	border-radius: 0.5em;
+	min-height:400px;
+	
+}
+.salir{
+position:absolute;
+margin-top:-25px;
+margin-left:-20px;
+}
+
+.descripcionazul{
+font-family: 'Open Sans', sans-serif;
+color:#2460A8;
+font-size:14px;
+}
+.botonold{
+font-family: 'Open Sans', sans-serif;
+color:#FFFFFF;
+font-size:12px;
+background:#2460A8;
+border:0px;
+padding-left:5px;
+padding-right:5px;
+cursor:pointer;
+}
+.botonold:hover{
+background:#C3CD2C;
+}

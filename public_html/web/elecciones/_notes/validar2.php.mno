@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsValidar" value="name:id;datatype:int,name:cedula;datatype:string,name:clave;datatype:string,name:nombre;datatype:string,name:correo;datatype:string,name:zona;datatype:int,name:activo;datatype:int,name:estado;datatype:int" />
+	<infoitem key="MM_css_include" value="" />
+</info>

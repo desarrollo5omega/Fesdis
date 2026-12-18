@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsRegistros" value="name:id;datatype:int,name:documento;datatype:string,name:nombre;datatype:string,name:correo;datatype:string,name:celular;datatype:string,name:zona;datatype:int,name:fecha;datatype:datetime" />
+	<infoitem key="UD_rsZona" value="name:id;datatype:int,name:zona;datatype:string,name:elegidos;datatype:int" />
+	<infoitem key="UD_rsUsuarios" value="name:id;datatype:int,name:cedula;datatype:string,name:celular;datatype:string,name:clave;datatype:string,name:nombre;datatype:string,name:correo;datatype:string,name:zona;datatype:int,name:activo;datatype:int,name:estado;datatype:int" />
+</info>

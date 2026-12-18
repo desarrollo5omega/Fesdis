@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsZonas" value="name:id;datatype:int,name:zona;datatype:string" />
+	<infoitem key="UD_rsvotacion" value="name:fecha_inicio;datatype:int,name:fecha_final;datatype:int,name:archivo;datatype:int,name:id;datatype:int" />
+</info>

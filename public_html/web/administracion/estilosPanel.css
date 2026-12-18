@@ -1,0 +1,40 @@
+@charset "utf-8";
+.titulo_Panel {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.fondoIngreso {
+	background-image:url(file://///OWS-SERVIDOR/htdocs/hidroneumaticos/imagenes/fondoIngreso.jpg);
+	background-repeat:no-repeat;
+	background-position:top;	
+}
+.textoBlanco {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.textoAzul {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: italic;
+	color: #102077;
+}
+.borSup {
+	background-image: url(file://///OWS-SERVIDOR/htdocs/hidroneumaticos/imagenes/plantillaomega/imagenes/cortes%20de%20plantilla_r3_c2.png);
+	background-repeat:no-repeat;
+}
+.borDerLat {
+	background-image: url(file://///OWS-SERVIDOR/htdocs/hidroneumaticos/imagenes/plantillaomega/imagenes/cortes%20de%20plantilla_r4_c3.png);
+	background-repeat: repeat-y;
+}
+.borInf {
+	background-image: url(file://///OWS-SERVIDOR/htdocs/hidroneumaticos/imagenes/plantillaomega/imagenes/cortes%20de%20plantilla_r7_c2.png);
+	background-repeat: no-repeat;
+}
+.borIzqlat {
+	background-image: url(file://///OWS-SERVIDOR/htdocs/hidroneumaticos/imagenes/plantillaomega/imagenes/cortes%20de%20plantilla_r4_c1.png);
+	background-repeat: repeat-y;
+}

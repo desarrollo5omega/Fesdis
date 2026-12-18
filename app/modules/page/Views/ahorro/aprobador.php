@@ -1,0 +1,1 @@
+<span style="color: #484849;"><?= $this->firmaAprobador ?></span>

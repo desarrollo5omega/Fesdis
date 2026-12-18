@@ -1,0 +1,509 @@
+@charset "utf-8";
+/* CSS Document */
+@import url(http://fonts.googleapis.com/css?family=Orbitron:700,400);
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,700|Open+Sans+Condensed:300,700);
+/*font-family: 'Orbitron', sans-serif;
+font-family: 'Open Sans', sans-serif;
+font-family: 'Open Sans Condensed', sans-serif;
+*/
+
+
+
+
+.botonera{
+padding-top:15px;
+}
+.botonera a{
+font-family: 'Open Sans', sans-serif;
+text-decoration:none;
+color:#FFFFFF;
+padding:15px;
+padding-bottom:18px;
+
+}
+.descripciongaleria{
+font-family: 'Open Sans', sans-serif;
+text-align:left;
+padding-top:20px;
+}
+.botonera a:hover{
+background:#7FB428;
+}
+.redes{
+padding-top:10px;
+}
+
+.botonera2 ul{
+	list-style:none;
+	margin:0;
+	padding:0;
+	z-index:99999;
+	position:relative;
+}
+
+.botonera2 ul li{
+display:inline-block;
+vertical-align:top;
+
+}
+.botonera li:hover{
+background:#FFFFFF;
+}
+
+.botonera2 ul li ul{
+position:absolute;
+width:90px;
+display:none;
+z-index:99999;
+
+}
+.botonera2 ul li ul li{
+margin:0px;
+padding:0px;
+width:200px;
+background:#FFF;
+ 
+}
+
+.botonera2 ul li ul li a{
+padding:5px;
+display:block;
+text-align:left;
+font-size:12px;
+
+}
+
+.botonera2 ul li ul li a:hover{
+ color:#005189;
+background:#FFFFFF;
+ background:url(../cortes/centros1.png) no-repeat bottom center;
+ text-align:left;
+}
+
+.botonera2 ul li:hover ul{
+display:block;
+}
+
+.botonera2 a{
+ display:inline-block;
+ font-family: 'Open Sans', sans-serif;
+ text-decoration:none;
+ padding:15px;
+ padding-bottom:40px;
+ padding-top:65px;
+ color:#595959;
+ background:#f1f1f1;
+ -webkit-border-top-left-radius: 3px;
+-webkit-border-top-right-radius: 3px;
+-moz-border-radius-topleft: 3px;
+-moz-border-radius-topright: 3px;
+border-top-left-radius: 3px;
+border-top-right-radius: 3px;
+}
+ 
+ 
+
+.botonera2 a:hover{
+ color:#005189;
+ background:url(../cortes/centros1.png) no-repeat bottom center;
+}
+
+.botonerafixed a{
+font-size:14px;
+padding:5px;
+padding-top:10px;
+padding-bottom:25px;
+}
+.titulobotonera{
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+ 
+}
+
+.tituloinicio{
+font-family: 'Open Sans Condensed', sans-serif;
+color:#005189;
+font-size:50px;
+}
+
+.descripcion{
+color:#595959;
+ font-family: 'Open Sans Condensed', sans-serif;
+ font-size:19px;
+ width:1050px;
+ padding-bottom:20px;
+}
+
+.titulocuadro{
+background:#7FB428;
+color:#FFFFFF;
+font-family: 'Orbitron', sans-serif;
+padding-top:10px;
+padding-bottom:10px;
+padding-left:20px;
+font-weight:700;
+}
+
+.titulointerna{
+font-family: 'Open Sans Condensed', sans-serif;
+color:#595959;
+font-size:35px;
+padding-top:20px;
+text-transform:uppercase;
+font-weight:700;
+}
+
+
+.cuadrito{
+background:#0072C8;
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+font-size:50px;
+}
+
+.titulofooter{
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+font-weight:700;
+font-size:16px;
+margin-bottom:20px;
+}
+
+.textofooter{
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+ font-size:14px;
+ padding-left:15px;
+}
+
+.textofooter a{
+text-decoration:none;
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+ font-size:14px;
+ padding-left:15px;
+}
+
+.enlacesinteres{
+background:#FFFFFF;
+width:100%;
+
+}
+
+.textofinal{
+font-family: 'Open Sans', sans-serif;
+ font-size:18px;
+ padding:15px;
+ 
+}
+
+.titulonoticia{
+color:#005189;
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+padding-top:10px;
+
+}
+
+.vermas{
+text-decoration:none;
+color:#005189;
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+padding-top:10px;
+}
+.vermasboton{
+text-decoration:none;
+color:#FFF;
+background:#005189;
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+padding:10px;
+}
+
+.vermasboton:hover{
+background:#FFF;
+color:#005189;
+}
+.descripcionnoticia{
+font-family: 'Open Sans', sans-serif;
+color:#595959;
+font-size:12px;
+}
+
+.descripcionnoticia img{
+display:none;
+}
+
+.subtitulo{
+color:#7EB427;
+ font-family: 'Open Sans Condensed', sans-serif;
+font-weight:700;
+font-size:26px;
+border-bottom:1px #cccccc solid;
+padding-bottom:10px;
+}
+
+.subtitulopq{
+color:#7EB427;
+ font-family: 'Open Sans Condensed', sans-serif;
+font-weight:700;
+font-size:20px;
+border-bottom:1px #cccccc solid;
+padding-bottom:10px;
+text-align:center;
+text-transform:uppercase;
+height:40px;
+line-height:20px;
+margin-bottom:10px;
+vertical-align:middle;
+display:table-cell;
+width:300px;
+}
+
+.descripcioninterna{
+font-family: 'Open Sans', sans-serif;
+color:#595959;
+font-size:16px;
+padding-top:20px;
+padding-bottom:20px;
+min-height:50px;
+}
+.descripcioninternanosotros{
+font-family: 'Open Sans', sans-serif;
+color:#595959;
+font-size:16px;
+padding-top:20px;
+padding-bottom:20px;
+
+}
+
+.descripcioninterna a{
+font-family: 'Open Sans', sans-serif;
+color:#595959;
+font-size:20px;
+padding-top:20px;
+padding-bottom:20px;
+}
+
+.descripcioninterna a:hover{
+color:#005189;
+}
+
+.beneficios{
+width:100%;
+background:#eeeeee;
+height:100px;
+margin-bottom:50px;
+}
+
+.borde{
+font-family: 'Open Sans', sans-serif;
+width:90%;
+padding:10px;
+padding-right:10px;
+padding-left:10px;
+}
+
+.simborde{
+font-family: 'Open Sans', sans-serif;
+width:300px;
+padding:10px;
+padding-right:10px;
+padding-left:10px;
+}
+
+.mensaje{
+font-family: 'Open Sans', sans-serif;
+width:90%;
+height:100px;
+padding:10px;
+padding-right:10px;
+padding-left:10px;
+}
+
+.boton1{
+margin-top:10px;
+font-family: 'Open Sans', sans-serif;
+border:none;
+color:#FFFFFF;
+background:#7EB427;
+padding:5px;
+cursor:pointer;
+}
+
+.titulopq{
+  font-family: 'Open Sans', sans-serif;
+  color:#7EB427;
+  width:100%;
+  border-bottom:1px #cccccc solid;
+  font-size:16px;
+  height:50px;
+  vertical-align:middle;
+  display:table-cell;
+}
+
+.titulosimulador{
+  font-family: 'Open Sans', sans-serif;
+  color:#595959;
+  font-size:14px;
+  width:300px;
+  display:inline-block;
+  text-align:left;
+  font-weight:700;
+}
+.tituloscotizador{
+  font-family: 'Open Sans', sans-serif;
+  color:#595959;
+  font-size:14px;
+  width:90px;
+  display:inline-block;
+  text-align:left;
+  font-weight:700;
+}
+.cajacontenido{
+width:300px;
+margin:5px;
+}
+
+.cajacontenido input, textarea{
+font-family: 'Open Sans', sans-serif;
+padding-top:5px;
+padding-bottom:5px;
+resize:none;
+
+}
+.texto{
+  font-family: 'Open Sans', sans-serif;
+  color:#595959;
+  font-size:14px;
+  width:239px;
+  display:inline-block;
+
+  font-weight:300;
+}
+
+.contenido{
+width:100%;
+min-height:550px;
+background:#E9E9E9;
+border-radius:1em;
+}
+
+.boton{
+border:none;
+font-family: 'Open Sans', sans-serif;
+color:#FFFFFF;
+background:#005189;
+padding:10px;
+cursor:pointer;
+margin-right:16%;
+margin-bottom:10px;
+}
+
+.descripcionsimulador{
+color:#595959;
+font-family: 'Open Sans', sans-serif;
+font-size:16px;
+
+padding-top:80px;
+}
+
+.datosResaltados{
+color:#FFF;
+font-family: 'Open Sans', sans-serif;
+padding:10px;
+font-size:18px;
+text-transform:uppercase;
+background:#7EB427;
+}
+
+.TitulosContenidos{
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+color:#595959;
+width:150px;
+}
+
+.titulosModNoticias{
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+color:#595959;
+}
+
+.imprimir{
+color:#FFFFFF;
+font-family: 'Open Sans', sans-serif;
+font-size:14px;
+border:none;
+background:#005189;
+margin-top:10px;
+margin-bottom:10px;
+padding:5px;
+}
+
+.botoncalcular{
+padding:10px;
+border:none;
+background:url(../cortes/boton-calcular.jpg) no-repeat center center;
+cursor:pointer;
+padding-bottom:50px;
+width:100%;
+}
+
+.cuadro{
+  color:#FFFFFF;
+  font-family: 'Open Sans', sans-serif;
+}
+@media (max-width:1100px) and (min-width:0px)
+{
+
+.botonera2 a{ 
+padding:11px;
+padding-bottom:15px;
+font-size:14px;
+}
+.titulobotonera{
+font-size:14px;
+}
+
+.titulocuadro{
+font-size:12px;
+}
+
+.textofooter{
+font-size:12px;
+}
+
+
+}
+
+@media (max-width:620px) and (min-width:0px)
+{
+.botoneraresponsive{
+position:fixed;
+width:200px;
+height:auto;
+left:0px;
+top:0;
+background:#005189;
+z-index:999999;
+}
+
+.botoneraresponsive a{
+font-family: 'Open Sans', sans-serif;
+width:180px;
+display:block;
+text-decoration:none;
+padding:10px;
+color:#FFFFFF;
+cursor:pointer;
+border-bottom:1px #FFFFFF solid;
+margin:0;
+text-align:center
+}
+
+.botoneraresponsive a:hover{
+  background: #7EB427;
+}
+}

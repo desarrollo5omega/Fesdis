@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsConfiguracion" value="name:id;datatype:int,name:fecha_inicio;datatype:datetime,name:fecha_final;datatype:datetime,name:archivo;datatype:string,name:archivo2;datatype:string" />
+</info>

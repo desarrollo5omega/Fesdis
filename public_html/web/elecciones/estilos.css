@@ -1,0 +1,247 @@
+/* CSS Document */
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,700');
+
+body{
+font-family:'Open Sans';
+}
+
+.titulo_votaciones{
+font-size:45px;
+color:white;
+font-family: 'Open Sans';
+text-shadow: 1px 2px 3px #005187;
+margin-top:40px;
+}
+
+.anio_votaciones{
+font-size:45px;
+color:white;
+font-family: 'Open Sans';
+text-shadow: 1px 2px 3px #005187;
+font-weight:bold;
+}
+
+.titulo_votaciones2{
+font-size:35px;
+color:#008E39;
+font-family: 'Open Sans';
+margin-top:0px;
+}
+
+.anio_votaciones2{
+font-size:38px;
+color:#008E39;
+font-family: 'Open Sans';
+font-weight:bold;
+}
+
+.pasos_votaciones{
+border-radius:5px;
+background:#FFFFFF;
+color:#008E39;
+font-size:24px;
+max-width:188px;
+padding:5px 10px;
+margin-top:54px;
+font-weight:bold;
+}
+.pasos_votaciones2{
+border-radius:0px;
+background:#595959;
+color:#FFFFFF;
+border:0px solid #9EBED7;
+font-size:24px;
+max-width:100%;
+margin-top:0px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.fondo_verde{
+background:#4AA127;
+padding:10px 20px;
+width:120px;
+}
+
+.logo_login{
+background:#EAF0F7;
+border-radius:4px;
+max-width:120px;
+margin-top:20px;
+margin-bottom:-20px;
+padding:1px 5px;
+}
+
+.caja_login{
+border:1px solid #EAF0F7;
+border-radius:4px;
+max-width:300px;
+width:100%;
+}
+
+.blanco_login{
+font-size:20px;
+color:white;
+font-family: 'Open Sans';
+text-shadow: 1px 2px 3px #005187;
+margin-top:40px;
+}
+.blanco_login2{
+font-size:13px;
+color:white;
+font-family: 'Open Sans';
+text-shadow: 1px 2px 3px #005187;
+margin-top:10px;
+}
+
+.campo_votacion{
+background:#FFFFFF;
+padding:5px;
+border:hidden;
+color:;
+max-width:200px;
+width:100%;
+font-size:14px;
+}
+
+input[type='number'] {
+    -moz-appearance:textfield;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+.boton_votaciones{
+padding:5px 40px;
+background:#FFFFFF;
+border:hidden;
+color:#005187;
+cursor:pointer;
+}
+.boton_votaciones2{
+padding:5px 20px;
+background:#645896;
+border:hidden;
+color:#FFFFFF;
+cursor:pointer;
+border-radius:4px;
+}
+.boton_votaciones2b{
+padding:5px 20px;
+background:red;
+border:hidden;
+color:#FFFFFF;
+cursor:pointer;
+border-radius:4px;
+}
+
+.ancho_candidatos{
+max-width:800px;
+width:100%;
+}
+
+
+
+.fondo_header{
+background:url(imagenes/nuevo2/fondo-header.jpg);
+background-size:cover;
+margin-bottom:20px;
+padding:10px;
+}
+
+.enlinea{
+display:inline-block;
+}
+
+.logo_votaciones img{
+max-width:200px;
+margin-right:100px;
+}
+
+.footer_votaciones{
+background:#595959;
+padding:20px;
+color:#FFFFFF;
+text-align:center;
+margin-top:20px;
+}
+
+.divisor_rojo{
+border-bottom:5px solid #E00915;
+margin-top:10px;
+}
+
+.bienvenido_votacion{
+color:#00903B;
+font-weight:bold;
+font-size:30px;
+}
+.bienvenido_votacion2{
+color:#00903B;
+font-weight:500;
+font-size:22px;
+}
+
+.bienvenido_votacion3{
+color:#4AA127;
+font-weight:500;
+font-size:18px;
+}
+
+.div_campo{
+background:#D6D6D6;
+padding:8px;
+border-radius:4px;
+color:#5F5F5F;
+font-size:12px;
+}
+
+.KT_tngtable1 input{
+border:1px solid #E1E1E1;
+padding:5px;
+border-radius:4px;
+margin-left:-5px;
+border-top-left-radius:0px;
+border-bottom-left-radius:0px;
+max-width:200px;
+}
+
+.KT_tngtable1{
+margin-top:20px;
+}
+
+.alto_votaciones{
+min-height:315px;
+}
+
+.KT_field_hint {
+    color: #005187 !important;
+}
+
+.fondo_azul{
+background:#005187;
+color:#FFFFFF;
+}
+
+.borde_fila{
+border-bottom:1px solid #E1E1E1;
+}
+
+.observacion_votacion{
+background:#F2F2F2;
+padding:5px;
+border:1px solid #E8E8E8;
+max-width:300px;
+width:100%;
+font-size:14px;
+border-radius:5px;
+}
+
+@media only screen and (max-width: 500px) {
+	.logo_votaciones img{
+	max-width:100%;
+	margin-right:0px;
+	}
+}

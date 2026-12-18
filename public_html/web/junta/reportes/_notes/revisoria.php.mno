@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsRegistros" value="name:id;datatype:int,name:empresa;datatype:string,name:nit;datatype:string,name:correo;datatype:string,name:principal;datatype:string,name:suplente;datatype:string,name:horas;datatype:string,name:valor;datatype:string,name:fecha;datatype:datetime" />
+</info>

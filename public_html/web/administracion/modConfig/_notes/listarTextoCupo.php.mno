@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rstexto_cupo1" value="name:texto_cupo;datatype:blob,name:id;datatype:int,name:archivo_cupo;datatype:string" />
+</info>

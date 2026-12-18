@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsZonas" value="name:id;datatype:int,name:zona;datatype:string,name:elegidos;datatype:int" />
+	<infoitem key="UD_rsTotal" value="name:id;datatype:int,name:candidato;datatype:int,name:usuario;datatype:int,name:fecha;datatype:datetime,name:opinion;datatype:blob,name:ip;datatype:string,name:isp;datatype:string,name:zona;datatype:int,name:numero;datatype:int" />
+	<infoitem key="UD_rsResultados" value="name:id;datatype:int,name:candidato;datatype:int,name:usuario;datatype:int,name:fecha;datatype:datetime,name:opinion;datatype:blob,name:ip;datatype:string,name:isp;datatype:string,name:zona;datatype:int,name:numero;datatype:int,name:id;datatype:int,name:numero;datatype:int,name:nombre;datatype:string,name:suplente;datatype:string,name:zona;datatype:int,name:lista;datatype:int,name:detalle;datatype:blob,name:id;datatype:int,name:zona;datatype:string,name:elegidos;datatype:int" />
+	<infoitem key="UD_rsCandidatos" value="name:id;datatype:int,name:numero;datatype:int,name:nombre;datatype:string,name:suplente;datatype:string,name:zona;datatype:int,name:lista;datatype:int,name:detalle;datatype:blob" />
+	<infoitem key="UD_rsUsuarios" value="name:id;datatype:int,name:cedula;datatype:string,name:clave;datatype:string,name:nombre;datatype:string,name:correo;datatype:string,name:zona;datatype:int,name:activo;datatype:int,name:estado;datatype:int" />
+	<infoitem key="UD_rsResultadoCandidato" value="name:id;datatype:int,name:candidato;datatype:int,name:usuario;datatype:int,name:fecha;datatype:datetime,name:opinion;datatype:blob,name:ip;datatype:string,name:isp;datatype:string,name:zona;datatype:int,name:numero;datatype:int" />
+</info>

@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rscandidatos" value="name:numero;datatype:int,name:nombre;datatype:int,name:foto;datatype:int,name:perfil;datatype:int,name:votacion;datatype:int,name:id;datatype:int" />
+	<infoitem key="UD_rsZona" value="name:id;datatype:int,name:zona;datatype:string,name:elegidos;datatype:int" />
+</info>

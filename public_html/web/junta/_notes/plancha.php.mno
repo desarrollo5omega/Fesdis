@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsplanchas" value="name:cedula;datatype:int,name:tipo;datatype:int,name:plancha;datatype:int,name:cedula1;datatype:int,name:nombre1;datatype:int,name:cedula2;datatype:int,name:nombre2;datatype:int,name:cedula3;datatype:int,name:nombre3;datatype:int,name:cedula4;datatype:int,name:nombre4;datatype:int,name:cedula5;datatype:int,name:nombre5;datatype:int,name:cedula6;datatype:int,name:nombre6;datatype:int,name:cedula7;datatype:int,name:nombre7;datatype:int,name:cedula8;datatype:int,name:nombre8;datatype:int,name:cedula9;datatype:int,name:nombre9;datatype:int,name:cedula10;datatype:int,name:nombre10;datatype:int,name:id;datatype:int" />
+	<infoitem key="UD_rsCedula" value="name:id;datatype:int,name:cedula;datatype:string,name:nombre;datatype:string,name:profesion;datatype:string,name:tiempo;datatype:string,name:empresa;datatype:string,name:cargo;datatype:string,name:cargos;datatype:blob,name:entidad;datatype:string,name:tiempo2;datatype:string,name:correo;datatype:string,name:terminos;datatype:int" />
+</info>

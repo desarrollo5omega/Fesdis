@@ -1,0 +1,106 @@
+@charset "utf-8";
+/* CSS Document */
+
+.titulosModNoticias {
+	font-family: "Trebuchet MS";
+	font-size: 10px;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	color: #000000;
+}
+.TitulosContenidos {
+	font-family: "Trebuchet MS";
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #00A7FF;
+}
+.contenidos {
+	font-family: "Trebuchet MS";
+	font-size: 10px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.contenidos12 {
+	font-family: "Trebuchet MS";
+	font-size: 12px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.TITULO {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #FFFFFF;
+}
+.tituloSolicitud {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: capitalize;
+	color: #0000FF;
+}
+.tutuloSolicitud {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #0000FF;
+}
+.titulofomulario {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 12px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal;  text-transform: uppercase; color: #0000FF;
+}
+.datosResaltados {
+	font-family: Arial, Helvetica, sans-serif;	font-size: 12px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: capitalize; color: #000000;
+}
+.autorizo {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 14px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: none; color: #0066FF;
+}
+
+.autorizo2 {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 14px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: none; color: #FFFFFF;
+}
+
+previoCupo {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #FFFFFF;
+}
+.cupo {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #FFFFFF;
+}
+
+

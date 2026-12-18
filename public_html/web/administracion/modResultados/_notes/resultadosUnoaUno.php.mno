@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsResultados" value="name:nombre;datatype:string,name:cedula;datatype:string,name:candidato;datatype:string,name:opinion;datatype:blob,name:zona;datatype:string,name:id;datatype:int" />
+</info>

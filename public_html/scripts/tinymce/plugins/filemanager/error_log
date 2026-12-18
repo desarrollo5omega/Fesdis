@@ -1,0 +1,80 @@
+[23-Feb-2020 18:10:12 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:12 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:12 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:10:12 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:10:21 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:21 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:21 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:10:21 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:10:55 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[23-Feb-2020 18:10:58 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:58 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:10:58 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:10:58 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:11:10 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:11:10 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:11:10 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:11:10 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:11:37 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[23-Feb-2020 18:11:57 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:11:57 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:11:57 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:11:57 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:12:04 America/Bogota] PHP Warning:  scandir(../../../../upload/): failed to open dir: No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:12:04 America/Bogota] PHP Warning:  scandir(): (errno 2): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 473
+[23-Feb-2020 18:12:04 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 482
+[23-Feb-2020 18:12:04 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/dialog.php on line 961
+[23-Feb-2020 18:12:33 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[23-Feb-2020 18:45:06 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 09:39:18 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 09:44:53 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 09:45:57 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 09:50:12 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 10:13:00 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 10:17:23 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 11:11:32 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[25-Feb-2020 11:11:53 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/omegasol/fesdis.com.co/public/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Apr-2021 12:06:05 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Apr-2021 12:07:36 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Apr-2021 12:09:09 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Apr-2021 12:11:46 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Nov-2021 17:25:30 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Nov-2021 17:28:22 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[09-Jan-2024 12:59:13 America/Bogota] PHP Warning:  move_uploaded_file(../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png): failed to open stream: No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 12:59:13 America/Bogota] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpKvMAKn' to '../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png' in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 12:59:13 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 12:59:13 America/Bogota] PHP Fatal error:  Uncaught Exception: file ../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png is missing or invalid in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php:346
+Stack trace:
+#0 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php(218): imageLib->resizeImage(122, 91, 'crop')
+#1 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php(93): create_img('../../../../upl...', 'thumbs/2024/FES...', 122, 91)
+#2 {main}
+  thrown in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php on line 346
+[09-Jan-2024 12:59:15 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 12:59:20 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 12:59:23 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 12:59:32 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:00:39 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:00:50 America/Bogota] PHP Warning:  move_uploaded_file(../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png): failed to open stream: No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 13:00:50 America/Bogota] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpJwXKgN' to '../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png' in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 13:00:50 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:00:50 America/Bogota] PHP Fatal error:  Uncaught Exception: file ../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png is missing or invalid in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php:346
+Stack trace:
+#0 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php(218): imageLib->resizeImage(122, 91, 'crop')
+#1 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php(93): create_img('../../../../upl...', 'thumbs/2024/FES...', 122, 91)
+#2 {main}
+  thrown in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php on line 346
+[09-Jan-2024 13:00:52 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:01:09 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:01:19 America/Bogota] PHP Warning:  move_uploaded_file(../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png): failed to open stream: No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 13:01:19 America/Bogota] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpvDtk0f' to '../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png' in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 87
+[09-Jan-2024 13:01:19 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[09-Jan-2024 13:01:19 America/Bogota] PHP Fatal error:  Uncaught Exception: file ../../../../upload/2024/FESDIS_Lista_Cumpleaños-Enero.png is missing or invalid in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php:346
+Stack trace:
+#0 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php(218): imageLib->resizeImage(122, 91, 'crop')
+#1 /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php(93): create_img('../../../../upl...', 'thumbs/2024/FES...', 122, 91)
+#2 {main}
+  thrown in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/php_image_magician.php on line 346
+[09-Jan-2024 13:01:36 America/Bogota] PHP Notice:  getimagesize(): Read error! in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/include/utils.php on line 569
+[13-Sep-2024 09:58:24 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[13-Sep-2024 09:59:11 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88
+[13-Sep-2024 10:13:09 America/Bogota] PHP Warning:  chmod(): No such file or directory in /home/fesdiscom/public_html/scripts/tinymce/plugins/filemanager/upload.php on line 88

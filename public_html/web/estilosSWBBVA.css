@@ -1,0 +1,370 @@
+@charset "utf-8";
+/* CSS Document */
+
+.titulosModNoticias {
+	font-family: "Trebuchet MS";
+	font-size: 10px;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	color: #000000;
+}
+.TitulosContenidos {
+	font-family: "Trebuchet MS";
+	font-size: 12px;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #00A7FF;
+}
+.contenidos {
+	font-family: "Trebuchet MS";
+	font-size: 10px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.contenidos11 {
+	font-family: "Trebuchet MS";
+	font-size: 11px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.contenidos12 {
+	font-family: "Trebuchet MS";
+	font-size: 12px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.contenidos14 {
+	font-family: "Trebuchet MS";
+	font-size: 14px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #000000;
+}
+
+.contenidosBlanco {
+	font-family: "Trebuchet MS";
+	font-size: 17px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #FFFFFF;
+}
+
+.TITULO {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #FFFFFF;
+}
+.tituloSolicitud {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: capitalize;
+	color: #0000FF;
+}
+
+.tituloSolicitud2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	color: #0000FF;
+}
+
+.tutuloSolicitud {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: uppercase;
+	color: #0000FF;
+}
+.titulofomulario {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 12px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal;  text-transform: uppercase; color: #0000FF;
+}
+.datosResaltados {
+	font-family: Arial, Helvetica, sans-serif;	font-size: 12px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: capitalize; color: #000000;
+}
+.autorizo {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 14px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: none; color: #0066FF;
+}
+
+.autorizo2 {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 14px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: none; color: #FFFFFF;
+}
+
+previoCupo {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #FFFFFF;
+}
+.cupo {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #FFFFFF;
+}
+
+.cupo2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	color: #FFFFFF;
+}
+
+.autorizo3 {
+	font-family: Arial, Helvetica, sans-serif; 	font-size: 18px; font-style: normal; line-height: normal; font-weight: bold;
+	font-variant: normal; text-transform: none; color: #FFFFFF; text-shadow: #000000 2px 2px 5px;
+}
+
+/*BOTON GRIS*/
+.botonGris {
+	-moz-box-shadow:inset 1px -1px 2px 0px #fcfcfc;
+	-webkit-box-shadow:inset 1px -1px 2px 0px #fcfcfc;
+	box-shadow:inset 1px -1px 2px 0px #fcfcfc;
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #f0f0f0), color-stop(1, #cfcfcf) );
+	background:-moz-linear-gradient( center top, #f0f0f0 5%, #cfcfcf 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f0f0f0', endColorstr='#cfcfcf');
+	background-color:#f0f0f0;
+	-moz-border-radius:3px;
+	-webkit-border-radius:3px;
+	border-radius:3px;
+	border:1px solid #707070;
+	display:inline-block;
+	color:#000000;
+	font-size:12px;
+	font-weight:normal;
+	padding:3px 16px;
+	text-decoration:none;
+	cursor:pointer;
+}.botonGris:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #B5E2FA), color-stop(1, #f0f0f0) );
+	background:-moz-linear-gradient( center bottom, #B5E2FA 5%, #f0f0f0 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#B5E2FA', endColorstr='#f0f0f0');
+	background-color:#cfcfcf;
+}.botonGris:active {
+	position:relative;
+	top:1px;
+}
+/*BOTON GRIS*/
+
+
+.tablaBlanca, .tablaBlanca th, .tablaBlanca td
+{
+border: 1px solid #CCCCCC;
+}
+
+.tablaBlanca2, .tablaBlanca2 th, .tablaBlanca2 td
+{
+border: 1px solid #999999;
+}
+
+.tablaBlanca3, .tablaBlanca3 th, .tablaBlanca3 td
+{
+border: 1px solid #FFFFFF;
+}
+
+.d1 {
+background:#FFFFFF;
+color: #009BDD;
+}
+
+.botonAzul {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #298ab1), color-stop(1, #00b7ff) );
+	background:-moz-linear-gradient( center top, #298ab1 5%, #00b7ff 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#298ab1', endColorstr='#00b7ff');
+	background-color:#298ab1;
+	-moz-border-radius:6px;
+	-webkit-border-radius:6px;
+	border-radius:6px;
+	border:1px solid #dcdcdc;
+	display:inline-block;
+	color:#ffffff;
+	font-family:arial;
+	font-size:15px;
+	font-weight:bold;
+	padding:6px 24px;
+	text-decoration:none;
+}.botonAzul:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #00b7ff), color-stop(1, #298ab1) );
+	background:-moz-linear-gradient( center top, #00b7ff 5%, #298ab1 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#00b7ff', endColorstr='#298ab1');
+	background-color:#00b7ff;
+}.botonAzul:active {
+	position:relative;
+	top:1px;
+}
+/* This imageless css button was generated by CSSButtonGenerator.com */
+
+.enlinea{
+display:inline-block;
+vertical-align:top;
+}
+
+.top{
+vertical-align:top;
+}
+
+.titulo{
+color:#034DAC; /*AZUL*/
+font-family:Arial, Helvetica, sans-serif;
+font-size:30px;
+}
+
+.div_logo{
+width:29%;
+}
+
+.div_titulo{
+width:50%;
+margin-top:40px;
+}
+
+.fondo_gris{
+background: rgba(228,228,228,1);
+background: -moz-linear-gradient(top, rgba(228,228,228,1) 0%, rgba(255,255,255,1) 100%);
+background: -webkit-gradient(left top, left bottom, color-stop(0%, rgba(228,228,228,1)), color-stop(100%, rgba(255,255,255,1)));
+background: -webkit-linear-gradient(top, rgba(228,228,228,1) 0%, rgba(255,255,255,1) 100%);
+background: -o-linear-gradient(top, rgba(228,228,228,1) 0%, rgba(255,255,255,1) 100%);
+background: -ms-linear-gradient(top, rgba(228,228,228,1) 0%, rgba(255,255,255,1) 100%);
+background: linear-gradient(to bottom, rgba(228,228,228,1) 0%, rgba(255,255,255,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#e4e4e4', endColorstr='#ffffff', GradientType=0 );
+}
+
+.pasos{
+color:#FFFFFF;
+font-family:Arial, Helvetica, sans-serif;
+font-size:20px;
+margin-right:30px;
+}
+
+.numeros{
+color:#144592; /*AZUL*/
+font-family:Arial, Helvetica, sans-serif;
+font-size:20px;
+}
+
+.fondo_pasos{
+margin-right:25px;
+}
+
+.altura_pasos{
+height:8px;
+}
+
+.div_pasos{
+margin-top:-35px; z-index:99; position:relative; margin-right:5px; margin-bottom:-20px;
+background:url(elecciones/imagenes/nuevo2/linea-pasos.jpg);
+background-repeat:no-repeat;
+width:1114px;
+height:38px;
+}
+
+.div_pasos2{
+margin-top:-35px; z-index:99; position:relative; margin-right:45px; margin-bottom:-20px;
+}
+
+.pointer{
+cursor:pointer;
+}
+
+.div_azul{
+background:#4AA127; /*verde*/
+padding:16px;
+}
+
+.titulo_verde{
+color:#144592; /*AZUL*/
+font-family:Arial, Helvetica, sans-serif;
+font-size:20px;
+}
+
+.titulo_blanco{
+color:#FFFFFF;
+font-family:Arial, Helvetica, sans-serif;
+font-size:30px;
+}
+
+.texto_blanco{
+color:#FFFFFF;
+font-family:Arial, Helvetica, sans-serif;
+font-size:20px;
+}
+
+.texto_blanco2{
+color:#FFFFFF;
+font-family:Arial, Helvetica, sans-serif;
+font-size:14px;
+}
+
+.caja_error{
+font-family:Arial, Helvetica, sans-serif;
+background:#FDE4E1;
+color:#B10009;
+font-size:14px;
+border:#FBD3C6 1px solid;
+border-radius:4px;
+padding:10px;
+}
+
+.titulo_asamblea{
+color:#79C74D; /*VERDE*/
+font-size:30px;
+font-family:Arial, Helvetica, sans-serif;
+position:absolute;
+top:50px;
+left:50%;
+margin-left:-0px;
+max-width:450px;
+}
+
+.solo_cel{
+	display:none;
+}
+@media only screen and (max-width: 600px) {
+	.no_cel{
+	display:none;
+	}
+	.solo_cel{
+		display:block;
+	}
+}

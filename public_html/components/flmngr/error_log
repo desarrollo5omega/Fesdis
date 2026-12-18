@@ -1,0 +1,88 @@
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114
+[23-Oct-2025 13:07:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function EdSDK\FlmngrServer\fs\imagecreatefromstring() in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php:114
+Stack trace:
+#0 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(490): EdSDK\FlmngrServer\fs\CachedFile->getPreview()
+#1 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/FileSystem.php(423): EdSDK\FlmngrServer\fs\FileSystem->getCachedImagePreviewAndResolution()
+#2 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/FlmngrServer.php(130): EdSDK\FlmngrServer\fs\FileSystem->reqGetImagePreviewAndResolution()
+#3 /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/flmngr.php(7): EdSDK\FlmngrServer\FlmngrServer::flmngrRequest()
+#4 {main}
+  thrown in /home/omegasol/zaphire.omegasolucionesweb.com/public/components/flmngr/vendor/edsdk/flmngr-server-php/src/fs/CachedFile.php on line 114

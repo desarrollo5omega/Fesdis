@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsusuarios" value="name:nombre;datatype:int,name:telefono;datatype:int,name:celular;datatype:int,name:correo;datatype:int,name:direccion;datatype:int,name:usuario;datatype:int,name:password;datatype:int,name:nivel;datatype:int,name:activo;datatype:int,name:id_Usuario;datatype:int" />
+	<infoitem key="UD_rsZonas" value="name:id;datatype:int,name:zona;datatype:string" />
+</info>
